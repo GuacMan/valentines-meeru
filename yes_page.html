@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>You Said Yes! 🧡</title>
+  <link rel="stylesheet" href="yes_style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>I knew you would say yes 🧡</h1>
+
+    <!-- GIF first -->
+    <div class="gif_container" id="gifSection">
+      <img
+        src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWM2bmp3aWwxODNnbGxoM2Zhdnlsazdva2JuMXozcWZ1ZmRmdHY5MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ytu2GUYbvhz7zShGwS/giphy.gif"
+        alt="Happy GIF"
+      />
+    </div>
+
+    <!-- Hidden video -->
+    <div class="video_container hidden" id="videoSection">
+      <video controls playsinline>
+        <source src="thevid.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+
+  <script>
+    // After 2 seconds, fade GIF out and show video
+    setTimeout(() => {
+      const gif = document.getElementById("gifSection");
+      const video = document.getElementById("videoSection");
+
+      gif.classList.add("fade-out");
+
+      setTimeout(() => {
+        gif.style.display = "none";
+        video.classList.remove("hidden");
+        video.classList.add("fade-in");
+      }, 800);
+
+    }, 2000);
+  </script>
+
+</body>
+</html>

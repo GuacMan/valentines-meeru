@@ -1,0 +1,88 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fff0f5, #ffe5d9);
+  font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.container {
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Title */
+h1 {
+  font-size: 2.3em;
+  color: #d35400;
+  margin-bottom: 20px;
+}
+
+/* GIF */
+.gif_container img {
+  width: 320px;
+  max-width: 90%;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Buttons area (important for movement) */
+.buttons {
+  position: relative;
+  width: 100%;
+  height: 150px; /* space for No to move */
+}
+
+/* Shared button styling */
+button {
+  font-size: 1.2em;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+  user-select: none;
+}
+
+/* YES button */
+.yes-button {
+  background-color: #ff914d;
+  color: white;
+  position: absolute;
+  left: 20px;
+  top: 55px;
+  box-shadow: 0 10px 18px rgba(255, 145, 77, 0.25);
+}
+
+.yes-button:hover {
+  transform: scale(1.05);
+  filter: brightness(1.05);
+}
+
+/* NO button */
+.no-button {
+  background-color: #888;
+  color: white;
+  position: absolute;
+  right: 20px;
+  top: 55px;
+  box-shadow: 0 10px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Small hint text */
+.hint {
+  margin-top: 15px;
+  opacity: 0.75;
+  font-size: 0.95rem;
+}
